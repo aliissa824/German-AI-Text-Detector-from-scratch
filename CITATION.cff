@@ -25,5 +25,6 @@ abstract: >-
   polished by a language model). The project builds a dataset of 30,629
   texts from openly licensed German academic papers and four AI models,
   and compares a zero-shot LLM, a TF-IDF baseline and five fine-tuned
-  transformer models, including significance tests, learning curves and
-  an analysis of which texts are hardest to detect.
+  transformer models, including significance tests, learning curves,
+  an analysis of which texts are hardest to detect, a humanizer attack,
+  behavioral tests and an error analysis that uncovers a line-break shortcut.

@@ -66,4 +66,4 @@ Open `humanizer_attack.ipynb` on a GPU with `HF_TOKEN` set (the dataset is priva
 
 ---
 
-[← 09 · Model comparison](../09_model-comparison/) -- [Back to overview →](../)
+[← 09 · Model comparison](../09_model-comparison/) -- [11 · Error analysis →](../11_error-analysis/)
