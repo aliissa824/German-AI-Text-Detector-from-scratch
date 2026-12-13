@@ -1,0 +1,16 @@
+model,version,Human texts flagged,Accuracy,Macro F1,AI-generated caught,AI-assisted caught
+TF-IDF,original,0.0853,0.916,0.9159,0.9956,0.8891
+TF-IDF,no line breaks,0.0853,0.916,0.9159,0.9956,0.8891
+TF-IDF,human + paragraphs,0.0853,,,,
+DistilBERT German,original,0.2013,0.913,0.9131,1.0,0.9726
+DistilBERT German,no line breaks,0.2013,0.913,0.9131,1.0,0.9726
+DistilBERT German,human + paragraphs,0.2013,,,,
+XLM-RoBERTa base,original,0.1783,0.9277,0.9275,1.0,0.9802
+XLM-RoBERTa base,no line breaks,0.1783,0.9277,0.9275,1.0,0.9802
+XLM-RoBERTa base,human + paragraphs,0.1783,,,,
+mmBERT-small,original,0.046,0.9635,0.9635,0.9989,0.9517
+mmBERT-small,no line breaks,0.046,0.9456,0.9457,0.9989,0.9078
+mmBERT-small,human + paragraphs,0.8512,,,,
+mmBERT-base,original,0.0733,0.9562,0.9564,1.0,0.9638
+mmBERT-base,no line breaks,0.0733,0.9393,0.9398,0.9967,0.9374
+mmBERT-base,human + paragraphs,0.7899,,,,

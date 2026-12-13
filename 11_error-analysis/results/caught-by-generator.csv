@@ -1,0 +1,9 @@
+generator_model,label,original,no line breaks
+deepseek-flash,ai_assisted,0.8906,0.8542
+deepseek-flash,ai_generated,1.0,0.9844
+gemini-3.8-flash,ai_assisted,0.996,0.9526
+gemini-3.8-flash,ai_generated,1.0,1.0
+gpt-5.6-luna,ai_assisted,0.9852,0.9704
+gpt-5.6-luna,ai_generated,1.0,1.0
+gpt-6-luna,ai_assisted,0.9696,0.9582
+gpt-6-luna,ai_generated,1.0,1.0

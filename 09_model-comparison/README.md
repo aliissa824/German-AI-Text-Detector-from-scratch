@@ -65,7 +65,7 @@ mmBERT-small's lead over XLM-RoBERTa and TF-IDF is real. Between mmBERT-small, m
 
 ## On texts from new sources
 
-The test set above comes from the same academic sources as the training data. Hassan also tested his runs of all six models on 869 texts from German Wikinews, Wikipedia, Wikivoyage and Wikibooks ([his step 14](https://github.com/HassanHijaze/german-ai-text-detector-from-scratch/tree/main/14_ood-model-comparison)):
+The test set above comes from the same academic sources as the training data. Hassan also tested his runs of all six models on 869 texts from German Wikinews, Wikipedia, Wikivoyage and Wikibooks ([his step 10](https://github.com/HassanHijaze/german-ai-text-detector-from-scratch/tree/main/10_ood-model-comparison)):
 
 | Model | Accuracy | Human texts wrongly flagged |
 |---|---|---|

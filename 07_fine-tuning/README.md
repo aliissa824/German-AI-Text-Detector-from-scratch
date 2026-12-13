@@ -4,7 +4,7 @@
 
 Five pretrained transformer models, fine-tuned on the dataset from step 04 with the same data, settings and evaluation. Unlike TF-IDF, they read words in context.
 
-**Result: the best models get about 96–97% right**, up from 91.6% for TF-IDF. On this test set, mmBERT-small, mmBERT-base and GELECTRA-large are practically tied. On texts from new sources, tested by Hassan ([his step 14](https://github.com/HassanHijaze/german-ai-text-detector-from-scratch/tree/main/14_ood-model-comparison)), **mmBERT-base is the strongest model**: it keeps 96.6%, while mmBERT-small drops to 81%.
+**Result: the best models get about 96–97% right**, up from 91.6% for TF-IDF. On this test set, mmBERT-small, mmBERT-base and GELECTRA-large are practically tied. On texts from new sources, tested by Hassan ([his step 10](https://github.com/HassanHijaze/german-ai-text-detector-from-scratch/tree/main/10_ood-model-comparison)), **mmBERT-base is the strongest model**: it keeps 96.6%, while mmBERT-small drops to 81%.
 
 ## Output format
 
