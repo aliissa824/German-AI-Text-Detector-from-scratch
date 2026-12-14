@@ -1,5 +1,4 @@
-# Everything the notebooks in steps 01–09 need.
-# The demo in 10_deployment has its own requirements.txt.
+# Everything the notebooks in steps 01–11 need
 #   pip install -r requirements.txt
 
 # 01 · Human data and 02 · AI data
